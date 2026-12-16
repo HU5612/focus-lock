@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">锁</string>
+    <string name="acc_summary">锁 · 专注守护</string>
+    <string name="acc_desc">专注锁定期间，把全屏遮罩重新盖到前台，防止通过切换应用绕开锁定。本服务不读取任何屏幕内容，只在窗口切换时被唤醒。</string>
+</resources>
